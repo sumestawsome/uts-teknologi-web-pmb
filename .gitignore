@@ -1,0 +1,98 @@
+# ============================================================
+# .gitignore root - Sistem PMB (Laravel REST API + React/Vite)
+# .gitignore bawaan Laravel (backend-api) dan Vite (frontend)
+# tetap dipertahankan dan bekerja bersama aturan di bawah ini.
+# ============================================================
+
+# --- Environment lokal (berisi rahasia) ---
+.env
+.env.*
+!.env.example
+
+# --- Dependency ---
+vendor/
+node_modules/
+
+# --- Build output ---
+dist/
+dist-ssr/
+/frontend/build/
+/backend-api/public/build/
+/backend-api/public/hot
+
+# --- Cache, log, session, dan file sementara Laravel ---
+*.log
+.phpunit.cache/
+.phpunit.result.cache
+/backend-api/bootstrap/cache/*.php
+/backend-api/storage/framework/cache/data/*
+/backend-api/storage/framework/sessions/*
+/backend-api/storage/framework/views/*
+/backend-api/storage/framework/testing/*
+/backend-api/storage/logs/*
+!/backend-api/**/.gitignore
+
+# --- Unggahan pengguna (pasfoto) dan tautan storage ---
+/backend-api/storage/app/public/*
+/backend-api/storage/app/private/*
+/backend-api/public/storage
+
+# --- Database lokal, dump, dan backup ---
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.dump
+*.bak
+*.backup
+*.orig
+*.tmp
+*.temp
+UTS-Backup*/
+
+# --- Konfigurasi IDE dan sistem operasi ---
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+*.suo
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Alat bantu AI dan pengujian sementara ---
+.playwright-mcp/
+.gemini/
+.agents/
+.antigravity/
+.claude/
+.cursor/
+.codex/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+test-results/
+playwright-report/
+coverage/
+scratch/
+tmp/
+
+# --- Dokumen audit dan aset laporan (disimpan lokal, tidak dipublikasikan) ---
+/PMB-UTS-FULL-PROJECT-AUDIT.md
+/PMB-UTS-REFACTORING-REPORT.md
+/PMB-UTS-FINAL-MYSQL-VERIFICATION.md
+/ASET-LAPORAN-UTS/
+/ASET-LAPORAN-UTS*.zip
+*.zip
+*.rar
+*.7z
+*.doc
+*.docx
+*.pdf
+
+# --- Materi dosen dan catatan kerja internal (bukan bagian aplikasi) ---
+/modul-referensi/
+/MODULE_PEMBELAJARAN_LARAVEL_AUTH_dosen.MD
+/proses_*.md

@@ -1,0 +1,28 @@
+# Normalisasi line ending: LF di repository agar konsisten di Windows dan Linux
+* text=auto eol=lf
+
+# Skrip Windows tetap CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Pengaturan diff
+*.php diff=php
+*.md diff=markdown
+*.css diff=css
+*.html diff=html
+
+# Berkas biner (tidak dinormalisasi)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+*.pdf binary
+*.zip binary

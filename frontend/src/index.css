@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* BRAND COLORS: RAW RGB */
+    --color-primary: 56 176 0;
+    --color-primary-light: 112 224 0;
+    --color-primary-dark: 0 114 0;
+    --color-primary-tint: 234 248 230;
+
+    --color-secondary: 248 96 21;
+    --color-secondary-light: 255 132 71;
+    --color-secondary-dark: 200 68 0;
+    --color-secondary-tint: 254 240 234;
+
+    --color-surface: 255 255 255;
+    --color-surface-muted: 248 250 252;
+    --color-border: 226 232 240;
+  }
+
+  *,
+  *::before,
+  *::after {
+    border-radius: 0px !important;
+  }
+
+  body {
+    background-color: rgb(var(--color-surface-muted));
+    color: #0f172a;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
